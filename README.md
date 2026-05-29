@@ -1,8 +1,18 @@
+<p align="center">
+  <img src="assets/icons/icon128.png" alt="StreamGuard logo" width="96" height="96">
+</p>
+
 # StreamGuard
 
 [Persian](README.fa.md)
 
 A Chrome extension for automatic Aparat chat moderation with a popup dashboard, an in-page floating panel, toxic language detection, repeated spam detection, trusted users, and visible moderation logs.
+
+## Screenshots
+
+| Popup dashboard | Floating panel |
+| --- | --- |
+| ![StreamGuard popup dashboard](docs/popup.png) | ![StreamGuard floating panel](docs/floating.png) |
 
 ## Open Source
 

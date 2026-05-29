@@ -1,8 +1,18 @@
+<p align="center">
+  <img src="assets/icons/icon128.png" alt="لوگوی StreamGuard" width="96" height="96">
+</p>
+
 # StreamGuard
 
 [English](README.md)
 
 اکستنشن کروم برای moderation خودکار چت‌های Aparat با داشبورد popup، پنل شناور داخل صفحه، تشخیص فحش، تشخیص اسپم تکراری، trusted users و لاگ قابل مشاهده داخل UI.
+
+## اسکرین‌شات‌ها
+
+| داشبورد popup | پنل شناور |
+| --- | --- |
+| ![داشبورد popup استریم‌گارد](docs/popup.png) | ![پنل شناور استریم‌گارد](docs/floating.png) |
 
 ## اوپن سورس
 
