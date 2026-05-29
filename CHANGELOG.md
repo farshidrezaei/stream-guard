@@ -6,11 +6,9 @@ This project follows the spirit of [Keep a Changelog](https://keepachangelog.com
 
 ## [Unreleased]
 
-### Added
+No unreleased changes yet.
 
-- Open source project files: license, contribution guide, code of conduct, security policy, support guide, and GitHub templates.
-
-## [1.0.0]
+## [1.0.0] - 2026-05-29
 
 ### Added
 
@@ -22,3 +20,4 @@ This project follows the spirit of [Keep a Changelog](https://keepachangelog.com
 - Trusted users.
 - Dry Run mode as the default.
 - Moderation and system health logs.
+- Open source project files: license, contribution guide, code of conduct, security policy, support guide, and GitHub templates.
