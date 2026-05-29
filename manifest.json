@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "StreamGuard",
+  "description": "Modern moderation dashboard for Persian live chat with toxic-message and spam detection.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "32": "assets/icons/icon32.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "action": {
+    "default_title": "StreamGuard",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "32": "assets/icons/icon32.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.aparat.com/*",
+        "https://aparat.com/*"
+      ],
+      "js": [
+        "content/namespace.js",
+        "content/dictionary.js",
+        "content/config.js",
+        "content/text-utils.js",
+        "content/formatters.js",
+        "content/events.js",
+        "content/storage.js",
+        "content/user-state.js",
+        "content/spam.js",
+        "content/detector.js",
+        "content/moderation-log.js",
+        "content/message-selectors.js",
+        "content/aparat-actions.js",
+        "content/message-dom.js",
+        "content/status.js",
+        "content/panel-render.js",
+        "content/panel-styles.js",
+        "content/panel-controller.js",
+        "content/runtime-bridge.js",
+        "content/main.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://www.aparat.com/*",
+    "https://aparat.com/*"
+  ],
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/icons/icon48.png"
+      ],
+      "matches": [
+        "https://www.aparat.com/*",
+        "https://aparat.com/*"
+      ]
+    }
+  ]
+}

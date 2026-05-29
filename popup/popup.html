@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreamGuard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="appbar">
+      <div class="brand">
+        <img class="logo" src="../assets/icons/icon48.png" alt="" aria-hidden="true">
+        <div>
+          <p>StreamGuard</p>
+          <h1>داشبورد Moderation</h1>
+        </div>
+      </div>
+      <span id="modeBadge" class="badge">...</span>
+    </header>
+
+    <section id="offline" class="notice" hidden>
+      تب فعال Aparat نیست یا StreamGuard هنوز در صفحه اجرا نشده است.
+    </section>
+
+    <section class="hero">
+      <div>
+        <span id="statusDot" class="status-dot"></span>
+        <strong id="statusEnabled">-</strong>
+        <small id="statusCopy">-</small>
+      </div>
+      <button id="toggleEnabled" type="button" class="power-button" aria-label="تغییر وضعیت">
+        <span></span>
+      </button>
+    </section>
+
+    <section class="metrics">
+      <div>
+        <span>فعال</span>
+        <strong id="recentUsers">-</strong>
+      </div>
+      <div>
+        <span>لاگ</span>
+        <strong id="storedLogs">-</strong>
+      </div>
+      <div>
+        <span>سابقه</span>
+        <strong id="storedUsers">-</strong>
+      </div>
+    </section>
+
+    <section class="control-panel">
+      <button id="toggleToxic" type="button" class="toggle-card">
+        <span>فحش</span>
+        <b>...</b>
+      </button>
+      <button id="toggleSpam" type="button" class="toggle-card">
+        <span>اسپم</span>
+        <b>...</b>
+      </button>
+      <button id="toggleDryRun" type="button" class="mode-action">...</button>
+    </section>
+
+    <nav class="tabs" aria-label="بخش‌ها">
+      <button type="button" class="tab is-active" data-tab="logs">تشخیص‌ها</button>
+      <button type="button" class="tab" data-tab="trusted">Trusted</button>
+      <button type="button" class="tab" data-tab="health">سلامت</button>
+    </nav>
+
+    <section class="tab-panel is-active" data-panel="logs">
+      <div class="section-title">
+        <h2>آخرین تشخیص‌ها</h2>
+        <button id="clearLogs" type="button" class="ghost-button">پاک کردن</button>
+      </div>
+      <div id="logs" class="list"></div>
+    </section>
+
+    <section class="tab-panel" data-panel="trusted">
+      <div class="section-title">
+        <h2>کاربران مطمئن</h2>
+      </div>
+      <form id="trustedForm" class="trusted-form">
+        <input id="trustedInput" type="text" autocomplete="off" placeholder="نام کاربری">
+        <button type="submit">افزودن</button>
+      </form>
+      <div id="trustedList" class="chips"></div>
+    </section>
+
+    <section class="tab-panel" data-panel="health">
+      <div class="section-title">
+        <h2>سلامت سیستم</h2>
+        <button id="resetSession" type="button" class="ghost-button">پاک‌سازی موقت</button>
+      </div>
+      <div id="systemEvents" class="list"></div>
+      <button id="resetStorage" type="button" class="reset-button">ریست سابقه و لاگ‌ها</button>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
